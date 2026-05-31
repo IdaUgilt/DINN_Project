@@ -1,0 +1,17 @@
+name: upinn-sird
+channels:
+  - conda-forge
+  - pytorch
+dependencies:
+  - python=3.11
+  - numpy
+  - scipy
+  - matplotlib
+  - pandas             # used in DINN_workbook.ipynb
+  - jupyter
+  - notebook
+  - pytorch::pytorch>=2.0
+  - pytorch::cpuonly   # remove this line if you want GPU/CUDA support
+  - pip
+  - pip:
+      - pysindy
